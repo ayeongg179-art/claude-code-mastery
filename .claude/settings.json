@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "PowerShell(Get-Command *)",
+      "PowerShell(C:\\\\Users\\\\littl\\\\.claude\\\\statusline.ps1)"
+    ]
+  },
+  "outputStyle": "Biginner Friendly"
+}
